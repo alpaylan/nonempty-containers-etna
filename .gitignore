@@ -13,3 +13,8 @@ tags
 /etna/dist-newstyle/
 /.marauders/
 /dist-newstyle/
+
+# etna runtime artifacts (auto-added)
+/coverage/
+*.profraw
+/profdata/
